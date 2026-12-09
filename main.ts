@@ -1,3 +1,4 @@
+// Writes a single lazy one-liner to entry.txt for the make.fun competition.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
